@@ -1,0 +1,401 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07DD7120C57FD1FAD4D10A49 /* palmsdk.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8E8D7F0037FB6F899F47D752 /* palmsdk.framework */; };
+		1224D558BF7E261CDB617D8F /* palmsdk.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8E8D7F0037FB6F899F47D752 /* palmsdk.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3C86783FF158681C35C71017 /* PalmCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFB0FA5F0AE3EE4144A4017 /* PalmCell.swift */; };
+		3DC065237EB38C7A8838A719 /* HandDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = C427DCD62C390B3CE793DFD8 /* HandDetector.swift */; };
+		68892E53F6498F7D501341E1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059CA6E4F31F4FEFDF6F71A5 /* AppDelegate.swift */; };
+		6E6C0404E1689C08D9E08571 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8109E2B1A2F4C22559C84C6C /* AboutViewController.swift */; };
+		B90BD3C6DD8D825923DC1648 /* RingProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BEACD7AF15CFD67A9041587 /* RingProgressView.swift */; };
+		BF2AFE24A2E46CDD428DB024 /* PalmCaptureViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4DD69259BF7F41321176D26 /* PalmCaptureViewController.swift */; };
+		C04A98F4AC2CEDD893C254FE /* GalleryImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52117A77872FAABC5062E6DB /* GalleryImage.swift */; };
+		C138881C50F66374D3AF2A7C /* PalmStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C41553C921B6ABB95AA270B3 /* PalmStore.swift */; };
+		C8324B629A36F06F15625E43 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 31769E0B7434A2820FCCD19F /* Assets.xcassets */; };
+		DCEA957D568C2FD6412D7956 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0776CB430966A6CB13296BC7 /* MainViewController.swift */; };
+		EB1587C971F3FD4931F9E973 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB74CD04F27B6116FDD59060 /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		15BBFE57504B28632559B850 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				1224D558BF7E261CDB617D8F /* palmsdk.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		059CA6E4F31F4FEFDF6F71A5 /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0776CB430966A6CB13296BC7 /* MainViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		31769E0B7434A2820FCCD19F /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		52117A77872FAABC5062E6DB /* GalleryImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GalleryImage.swift; sourceTree = "<group>"; };
+		6BEACD7AF15CFD67A9041587 /* RingProgressView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RingProgressView.swift; sourceTree = "<group>"; };
+		6BFB0FA5F0AE3EE4144A4017 /* PalmCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PalmCell.swift; sourceTree = "<group>"; };
+		758A311AA34A78400BC4BC4E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8109E2B1A2F4C22559C84C6C /* AboutViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
+		8E8D7F0037FB6F899F47D752 /* palmsdk.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = palmsdk.framework; sourceTree = "<group>"; };
+		A4DD69259BF7F41321176D26 /* PalmCaptureViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PalmCaptureViewController.swift; sourceTree = "<group>"; };
+		C41553C921B6ABB95AA270B3 /* PalmStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PalmStore.swift; sourceTree = "<group>"; };
+		C427DCD62C390B3CE793DFD8 /* HandDetector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HandDetector.swift; sourceTree = "<group>"; };
+		DB74CD04F27B6116FDD59060 /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		EF45405277DFE72A68051658 /* PalmDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PalmDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B0D77A99A70C14E8C25CDC4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07DD7120C57FD1FAD4D10A49 /* palmsdk.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5CD0106475CF1ADA27F57E1C = {
+			isa = PBXGroup;
+			children = (
+				93790AA390204D4F0D2A4B34 /* Products */,
+				D8A8106D800CAC31DF49F48E /* Frameworks */,
+				AA11967841F3AF78EDFF5740 /* PalmDemo */,
+			);
+			sourceTree = "<group>";
+		};
+		93790AA390204D4F0D2A4B34 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EF45405277DFE72A68051658 /* PalmDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA11967841F3AF78EDFF5740 /* PalmDemo */ = {
+			isa = PBXGroup;
+			children = (
+				8109E2B1A2F4C22559C84C6C /* AboutViewController.swift */,
+				059CA6E4F31F4FEFDF6F71A5 /* AppDelegate.swift */,
+				31769E0B7434A2820FCCD19F /* Assets.xcassets */,
+				52117A77872FAABC5062E6DB /* GalleryImage.swift */,
+				C427DCD62C390B3CE793DFD8 /* HandDetector.swift */,
+				758A311AA34A78400BC4BC4E /* Info.plist */,
+				0776CB430966A6CB13296BC7 /* MainViewController.swift */,
+				A4DD69259BF7F41321176D26 /* PalmCaptureViewController.swift */,
+				6BFB0FA5F0AE3EE4144A4017 /* PalmCell.swift */,
+				C41553C921B6ABB95AA270B3 /* PalmStore.swift */,
+				6BEACD7AF15CFD67A9041587 /* RingProgressView.swift */,
+				DB74CD04F27B6116FDD59060 /* Theme.swift */,
+			);
+			name = PalmDemo;
+			path = PalmDemo;
+			sourceTree = "<group>";
+		};
+		D8A8106D800CAC31DF49F48E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8E8D7F0037FB6F899F47D752 /* palmsdk.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DE55C4B7A5B04C56DDCA9903 /* PalmDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1756D4C6490CBCB1A5C93B9B /* Build configuration list for PBXNativeTarget "PalmDemo" */;
+			buildPhases = (
+				DD7D9EA3E2AB3240100FB290 /* Sources */,
+				B0D77A99A70C14E8C25CDC4A /* Frameworks */,
+				9DA2E5D27F451E57661D13BA /* Resources */,
+				15BBFE57504B28632559B850 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PalmDemo;
+			productName = PalmDemo;
+			productReference = EF45405277DFE72A68051658 /* PalmDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A81F3AE9162693BD06AAD4A5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = DF463D2421FDAAB2FAE49CF4 /* Build configuration list for PBXProject "PalmDemo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5CD0106475CF1ADA27F57E1C;
+			productRefGroup = 93790AA390204D4F0D2A4B34 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE55C4B7A5B04C56DDCA9903 /* PalmDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9DA2E5D27F451E57661D13BA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8324B629A36F06F15625E43 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DD7D9EA3E2AB3240100FB290 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E6C0404E1689C08D9E08571 /* AboutViewController.swift in Sources */,
+				68892E53F6498F7D501341E1 /* AppDelegate.swift in Sources */,
+				C04A98F4AC2CEDD893C254FE /* GalleryImage.swift in Sources */,
+				3DC065237EB38C7A8838A719 /* HandDetector.swift in Sources */,
+				DCEA957D568C2FD6412D7956 /* MainViewController.swift in Sources */,
+				BF2AFE24A2E46CDD428DB024 /* PalmCaptureViewController.swift in Sources */,
+				3C86783FF158681C35C71017 /* PalmCell.swift in Sources */,
+				C138881C50F66374D3AF2A7C /* PalmStore.swift in Sources */,
+				B90BD3C6DD8D825923DC1648 /* RingProgressView.swift in Sources */,
+				EB1587C971F3FD4931F9E973 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0914E43C5835B02E77A091A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6G7RACBX72;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PalmDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kbyai.palmdemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3CBBD761D0FEF25680F70807 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9C6840F6DC14C95F2D304624 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6G7RACBX72;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PalmDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kbyai.palmdemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F7490D014CBB01C653C576AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1756D4C6490CBCB1A5C93B9B /* Build configuration list for PBXNativeTarget "PalmDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0914E43C5835B02E77A091A6 /* Release */,
+				9C6840F6DC14C95F2D304624 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DF463D2421FDAAB2FAE49CF4 /* Build configuration list for PBXProject "PalmDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3CBBD761D0FEF25680F70807 /* Debug */,
+				F7490D014CBB01C653C576AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A81F3AE9162693BD06AAD4A5 /* Project object */;
+}
