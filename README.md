@@ -57,7 +57,7 @@ You can visit our YouTube video [here](https://www.youtube.com/watch?v=Z8mIbdopA
 
 ## SDK License
 The `SDK` requires a license key for each `bundle ID`. The license of the demo is in `PalmDemo/MainViewController.swift` and works only with the `bundle ID` of the demo.
-- The code below shows how to use the license: https://github.com/kby-ai/Palmprint-Recognition-Android/blob/c60738c19e6061c718e9039224c6b1718add79ee/app/src/main/java/com/kbyai/palmdemo/MainActivity.kt#L163-L170
+- The code below shows how to use the license: https://github.com/kby-ai/Palmprint-Recognition-iOS/blob/4d651c5cef061f1ea473c10268b73e900b8ce024/PalmDemo/MainViewController.swift#L10-L16
 - To request a license, please contact us:</br>
 🧙`Email:` contact@kby-ai.com</br>
 🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
