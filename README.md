@@ -30,8 +30,9 @@ Additionally, we have trained a dedicated `palm vein recognition` model to furth
   | 1        | [Palmprint Recognition - Linux](https://github.com/kby-ai/Palmprint-Recognition-Linux)    | Palmprint Comparison Linux SDK | Available |
   | 2        | [Palmprint Recognition - Docker](https://hub.docker.com/r/kbyai/palmprint-recognition)    | Palmprint Comparison Docker Image | Available |
   | 3        | [Palmvein Recognition - Linux](https://github.com/kby-ai/Palmvein-Recognition-Docker)    | Palmvein Comparison Linux SDK | Available |
-  | ➡️        | <b>[Palmprint Recognition - Android](https://github.com/kby-ai/Palmprint-Recognition-Android)</b>    | <b>Palmprint Comparison Android SDK </b>| <b>Available</b> |
-  | 5        | [Palmvein Recognition - Docker](https://hub.docker.com/r/kbyai/palmvein-recognition)    | Palmvein Comparison Docker Image | Available |
+  | 4        | [Palmprint Recognition - Android](https://github.com/kby-ai/Palmprint-Recognition-Android)    | Palmprint Comparison Android SDK | Available |
+  | ➡️        | <b>[Palmprint Recognition - iOS](https://github.com/kby-ai/Palmprint-Recognition-iOS)</b>    | <b>Palmprint Comparison iOS SDK </b>| <b>Available</b> |
+  | 6        | [Palmvein Recognition - Docker](https://hub.docker.com/r/kbyai/palmvein-recognition)    | Palmvein Comparison Docker Image | Available |
 
 > To get more products, please visit products [here](https://github.com/kby-ai):<br/>
 > In this repository, we have integrated `KBY-AI`’s advanced `palmprint ROI extraction` and `palmprint feature matching` technologies into a native `iOS` application, enabling seamless and accurate biometric recognition.</br>
